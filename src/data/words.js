@@ -1,0 +1,123 @@
+export const words = [
+  // GREETINGS (w001–w010)
+  { id: 'w001', norwegian: 'Hei', english: 'Hello', article: null, plural: null, category: 'greetings', level: 'beginner', imageEmoji: '👋', phoneticHint: 'hay', ttsText: 'Hei' },
+  { id: 'w002', norwegian: 'Ha det', english: 'Goodbye', article: null, plural: null, category: 'greetings', level: 'beginner', imageEmoji: '🙋', phoneticHint: 'hah-deh', ttsText: 'Ha det' },
+  { id: 'w003', norwegian: 'Takk', english: 'Thank you', article: null, plural: null, category: 'greetings', level: 'beginner', imageEmoji: '🙏', phoneticHint: 'tahk', ttsText: 'Takk' },
+  { id: 'w004', norwegian: 'Vær så snill', english: 'Please', article: null, plural: null, category: 'greetings', level: 'beginner', imageEmoji: '😊', phoneticHint: 'vair-so-snil', ttsText: 'Vær så snill' },
+  { id: 'w005', norwegian: 'Ja', english: 'Yes', article: null, plural: null, category: 'greetings', level: 'beginner', imageEmoji: '✅', phoneticHint: 'yah', ttsText: 'Ja' },
+  { id: 'w006', norwegian: 'Nei', english: 'No', article: null, plural: null, category: 'greetings', level: 'beginner', imageEmoji: '❌', phoneticHint: 'nay', ttsText: 'Nei' },
+  { id: 'w007', norwegian: 'Unnskyld', english: 'Sorry / Excuse me', article: null, plural: null, category: 'greetings', level: 'beginner', imageEmoji: '😅', phoneticHint: 'oon-shool', ttsText: 'Unnskyld' },
+  { id: 'w008', norwegian: 'God morgen', english: 'Good morning', article: null, plural: null, category: 'greetings', level: 'beginner', imageEmoji: '🌅', phoneticHint: 'goo mor-en', ttsText: 'God morgen' },
+  { id: 'w009', norwegian: 'God natt', english: 'Good night', article: null, plural: null, category: 'greetings', level: 'beginner', imageEmoji: '🌙', phoneticHint: 'goo naht', ttsText: 'God natt' },
+  { id: 'w010', norwegian: 'Hvordan har du det?', english: 'How are you?', article: null, plural: null, category: 'greetings', level: 'intermediate', imageEmoji: '🤔', phoneticHint: 'vor-dahn har doo deh', ttsText: 'Hvordan har du det?' },
+
+  // FAMILY (w011–w020)
+  { id: 'w011', norwegian: 'mor', english: 'mother', article: 'ei', plural: 'mødre', category: 'family', level: 'beginner', imageEmoji: '👩', phoneticHint: 'moor', ttsText: 'ei mor' },
+  { id: 'w012', norwegian: 'far', english: 'father', article: 'en', plural: 'fedre', category: 'family', level: 'beginner', imageEmoji: '👨', phoneticHint: 'fahr', ttsText: 'en far' },
+  { id: 'w013', norwegian: 'søster', english: 'sister', article: 'ei', plural: 'søstre', category: 'family', level: 'beginner', imageEmoji: '👧', phoneticHint: 'soos-ter', ttsText: 'ei søster' },
+  { id: 'w014', norwegian: 'bror', english: 'brother', article: 'en', plural: 'brødre', category: 'family', level: 'beginner', imageEmoji: '👦', phoneticHint: 'broor', ttsText: 'en bror' },
+  { id: 'w015', norwegian: 'bestemor', english: 'grandmother', article: 'ei', plural: 'bestemødre', category: 'family', level: 'beginner', imageEmoji: '👵', phoneticHint: 'bes-teh-moor', ttsText: 'ei bestemor' },
+  { id: 'w016', norwegian: 'bestefar', english: 'grandfather', article: 'en', plural: 'bestefedre', category: 'family', level: 'beginner', imageEmoji: '👴', phoneticHint: 'bes-teh-fahr', ttsText: 'en bestefar' },
+  { id: 'w017', norwegian: 'baby', english: 'baby', article: 'en', plural: 'babyer', category: 'family', level: 'beginner', imageEmoji: '👶', phoneticHint: 'bay-bee', ttsText: 'en baby' },
+  { id: 'w018', norwegian: 'barn', english: 'child', article: 'et', plural: 'barn', category: 'family', level: 'beginner', imageEmoji: '🧒', phoneticHint: 'bahn', ttsText: 'et barn' },
+  { id: 'w019', norwegian: 'hund', english: 'dog', article: 'en', plural: 'hunder', category: 'family', level: 'beginner', imageEmoji: '🐕', phoneticHint: 'hoon', ttsText: 'en hund' },
+  { id: 'w020', norwegian: 'katt', english: 'cat', article: 'en', plural: 'katter', category: 'family', level: 'beginner', imageEmoji: '🐈', phoneticHint: 'kaht', ttsText: 'en katt' },
+
+  // HOME (w021–w030)
+  { id: 'w021', norwegian: 'hus', english: 'house', article: 'et', plural: 'hus', category: 'home', level: 'beginner', imageEmoji: '🏠', phoneticHint: 'hoos', ttsText: 'et hus' },
+  { id: 'w022', norwegian: 'rom', english: 'room', article: 'et', plural: 'rom', category: 'home', level: 'beginner', imageEmoji: '🚪', phoneticHint: 'room', ttsText: 'et rom' },
+  { id: 'w023', norwegian: 'kjøkken', english: 'kitchen', article: 'et', plural: 'kjøkken', category: 'home', level: 'beginner', imageEmoji: '🍳', phoneticHint: 'chuk-en', ttsText: 'et kjøkken' },
+  { id: 'w024', norwegian: 'bad', english: 'bathroom', article: 'et', plural: 'bad', category: 'home', level: 'beginner', imageEmoji: '🛁', phoneticHint: 'bahd', ttsText: 'et bad' },
+  { id: 'w025', norwegian: 'seng', english: 'bed', article: 'ei', plural: 'senger', category: 'home', level: 'beginner', imageEmoji: '🛏️', phoneticHint: 'seng', ttsText: 'ei seng' },
+  { id: 'w026', norwegian: 'stol', english: 'chair', article: 'en', plural: 'stoler', category: 'home', level: 'beginner', imageEmoji: '🪑', phoneticHint: 'stool', ttsText: 'en stol' },
+  { id: 'w027', norwegian: 'bord', english: 'table', article: 'et', plural: 'bord', category: 'home', level: 'beginner', imageEmoji: '🪞', phoneticHint: 'boor', ttsText: 'et bord' },
+  { id: 'w028', norwegian: 'dør', english: 'door', article: 'ei', plural: 'dører', category: 'home', level: 'beginner', imageEmoji: '🚪', phoneticHint: 'door', ttsText: 'ei dør' },
+  { id: 'w029', norwegian: 'vindu', english: 'window', article: 'et', plural: 'vinduer', category: 'home', level: 'beginner', imageEmoji: '🪟', phoneticHint: 'vin-doo', ttsText: 'et vindu' },
+  { id: 'w030', norwegian: 'trapp', english: 'stairs', article: 'ei', plural: 'trapper', category: 'home', level: 'intermediate', imageEmoji: '🪜', phoneticHint: 'trahp', ttsText: 'ei trapp' },
+
+  // BUILDINGS (w031–w040)
+  { id: 'w031', norwegian: 'skole', english: 'school', article: 'en', plural: 'skoler', category: 'buildings', level: 'beginner', imageEmoji: '🏫', phoneticHint: 'skoo-leh', ttsText: 'en skole' },
+  { id: 'w032', norwegian: 'butikk', english: 'shop', article: 'en', plural: 'butikker', category: 'buildings', level: 'beginner', imageEmoji: '🏪', phoneticHint: 'boo-tik', ttsText: 'en butikk' },
+  { id: 'w033', norwegian: 'park', english: 'park', article: 'en', plural: 'parker', category: 'buildings', level: 'beginner', imageEmoji: '🌳', phoneticHint: 'pahrk', ttsText: 'en park' },
+  { id: 'w034', norwegian: 'bibliotek', english: 'library', article: 'et', plural: 'biblioteker', category: 'buildings', level: 'beginner', imageEmoji: '📚', phoneticHint: 'bib-lee-oh-tek', ttsText: 'et bibliotek' },
+  { id: 'w035', norwegian: 'sykehus', english: 'hospital', article: 'et', plural: 'sykehus', category: 'buildings', level: 'intermediate', imageEmoji: '🏥', phoneticHint: 'see-keh-hoos', ttsText: 'et sykehus' },
+  { id: 'w036', norwegian: 'kirke', english: 'church', article: 'ei', plural: 'kirker', category: 'buildings', level: 'intermediate', imageEmoji: '⛪', phoneticHint: 'keer-keh', ttsText: 'ei kirke' },
+  { id: 'w037', norwegian: 'restaurant', english: 'restaurant', article: 'en', plural: 'restauranter', category: 'buildings', level: 'beginner', imageEmoji: '🍽️', phoneticHint: 'res-toh-rang', ttsText: 'en restaurant' },
+  { id: 'w038', norwegian: 'tog', english: 'train', article: 'et', plural: 'tog', category: 'buildings', level: 'beginner', imageEmoji: '🚂', phoneticHint: 'toog', ttsText: 'et tog' },
+  { id: 'w039', norwegian: 'buss', english: 'bus', article: 'en', plural: 'busser', category: 'buildings', level: 'beginner', imageEmoji: '🚌', phoneticHint: 'boos', ttsText: 'en buss' },
+  { id: 'w040', norwegian: 'flyplass', english: 'airport', article: 'en', plural: 'flyplasser', category: 'buildings', level: 'intermediate', imageEmoji: '✈️', phoneticHint: 'flee-plahs', ttsText: 'en flyplass' },
+
+  // DAYS (w041–w050)
+  { id: 'w041', norwegian: 'mandag', english: 'Monday', article: 'en', plural: null, category: 'days', level: 'beginner', imageEmoji: '📅', phoneticHint: 'mahn-dahg', ttsText: 'mandag' },
+  { id: 'w042', norwegian: 'tirsdag', english: 'Tuesday', article: 'en', plural: null, category: 'days', level: 'beginner', imageEmoji: '📅', phoneticHint: 'teers-dahg', ttsText: 'tirsdag' },
+  { id: 'w043', norwegian: 'onsdag', english: 'Wednesday', article: 'en', plural: null, category: 'days', level: 'beginner', imageEmoji: '📅', phoneticHint: 'oons-dahg', ttsText: 'onsdag' },
+  { id: 'w044', norwegian: 'torsdag', english: 'Thursday', article: 'en', plural: null, category: 'days', level: 'beginner', imageEmoji: '📅', phoneticHint: 'toors-dahg', ttsText: 'torsdag' },
+  { id: 'w045', norwegian: 'fredag', english: 'Friday', article: 'en', plural: null, category: 'days', level: 'beginner', imageEmoji: '🎉', phoneticHint: 'freh-dahg', ttsText: 'fredag' },
+  { id: 'w046', norwegian: 'lørdag', english: 'Saturday', article: 'en', plural: null, category: 'days', level: 'beginner', imageEmoji: '🎈', phoneticHint: 'loor-dahg', ttsText: 'lørdag' },
+  { id: 'w047', norwegian: 'søndag', english: 'Sunday', article: 'en', plural: null, category: 'days', level: 'beginner', imageEmoji: '☀️', phoneticHint: 'soon-dahg', ttsText: 'søndag' },
+  { id: 'w048', norwegian: 'dag', english: 'day', article: 'en', plural: 'dager', category: 'days', level: 'beginner', imageEmoji: '🌞', phoneticHint: 'dahg', ttsText: 'en dag' },
+  { id: 'w049', norwegian: 'uke', english: 'week', article: 'ei', plural: 'uker', category: 'days', level: 'beginner', imageEmoji: '🗓️', phoneticHint: 'oo-keh', ttsText: 'ei uke' },
+  { id: 'w050', norwegian: 'helg', english: 'weekend', article: 'ei', plural: 'helger', category: 'days', level: 'beginner', imageEmoji: '🥳', phoneticHint: 'helg', ttsText: 'ei helg' },
+
+  // NUMBERS (w051–w060)
+  { id: 'w051', norwegian: 'en', english: 'one', article: null, plural: null, category: 'numbers', level: 'beginner', imageEmoji: '1️⃣', phoneticHint: 'en', ttsText: 'en' },
+  { id: 'w052', norwegian: 'to', english: 'two', article: null, plural: null, category: 'numbers', level: 'beginner', imageEmoji: '2️⃣', phoneticHint: 'too', ttsText: 'to' },
+  { id: 'w053', norwegian: 'tre', english: 'three', article: null, plural: null, category: 'numbers', level: 'beginner', imageEmoji: '3️⃣', phoneticHint: 'treh', ttsText: 'tre' },
+  { id: 'w054', norwegian: 'fire', english: 'four', article: null, plural: null, category: 'numbers', level: 'beginner', imageEmoji: '4️⃣', phoneticHint: 'fee-reh', ttsText: 'fire' },
+  { id: 'w055', norwegian: 'fem', english: 'five', article: null, plural: null, category: 'numbers', level: 'beginner', imageEmoji: '5️⃣', phoneticHint: 'fem', ttsText: 'fem' },
+  { id: 'w056', norwegian: 'seks', english: 'six', article: null, plural: null, category: 'numbers', level: 'beginner', imageEmoji: '6️⃣', phoneticHint: 'sex', ttsText: 'seks' },
+  { id: 'w057', norwegian: 'sju', english: 'seven', article: null, plural: null, category: 'numbers', level: 'beginner', imageEmoji: '7️⃣', phoneticHint: 'shoo', ttsText: 'sju' },
+  { id: 'w058', norwegian: 'åtte', english: 'eight', article: null, plural: null, category: 'numbers', level: 'beginner', imageEmoji: '8️⃣', phoneticHint: 'ot-teh', ttsText: 'åtte' },
+  { id: 'w059', norwegian: 'ni', english: 'nine', article: null, plural: null, category: 'numbers', level: 'beginner', imageEmoji: '9️⃣', phoneticHint: 'nee', ttsText: 'ni' },
+  { id: 'w060', norwegian: 'ti', english: 'ten', article: null, plural: null, category: 'numbers', level: 'beginner', imageEmoji: '🔟', phoneticHint: 'tee', ttsText: 'ti' },
+
+  // COLORS (w061–w070)
+  { id: 'w061', norwegian: 'rød', english: 'red', article: null, plural: null, category: 'colors', level: 'beginner', imageEmoji: '🔴', phoneticHint: 'rood', ttsText: 'rød' },
+  { id: 'w062', norwegian: 'blå', english: 'blue', article: null, plural: null, category: 'colors', level: 'beginner', imageEmoji: '🔵', phoneticHint: 'blaw', ttsText: 'blå' },
+  { id: 'w063', norwegian: 'gul', english: 'yellow', article: null, plural: null, category: 'colors', level: 'beginner', imageEmoji: '🟡', phoneticHint: 'gool', ttsText: 'gul' },
+  { id: 'w064', norwegian: 'grønn', english: 'green', article: null, plural: null, category: 'colors', level: 'beginner', imageEmoji: '🟢', phoneticHint: 'grun', ttsText: 'grønn' },
+  { id: 'w065', norwegian: 'hvit', english: 'white', article: null, plural: null, category: 'colors', level: 'beginner', imageEmoji: '⚪', phoneticHint: 'veet', ttsText: 'hvit' },
+  { id: 'w066', norwegian: 'svart', english: 'black', article: null, plural: null, category: 'colors', level: 'beginner', imageEmoji: '⚫', phoneticHint: 'svahrt', ttsText: 'svart' },
+  { id: 'w067', norwegian: 'oransje', english: 'orange', article: null, plural: null, category: 'colors', level: 'beginner', imageEmoji: '🟠', phoneticHint: 'oh-rahn-sheh', ttsText: 'oransje' },
+  { id: 'w068', norwegian: 'rosa', english: 'pink', article: null, plural: null, category: 'colors', level: 'beginner', imageEmoji: '🌸', phoneticHint: 'roo-sah', ttsText: 'rosa' },
+  { id: 'w069', norwegian: 'lilla', english: 'purple', article: null, plural: null, category: 'colors', level: 'beginner', imageEmoji: '🟣', phoneticHint: 'lil-ah', ttsText: 'lilla' },
+  { id: 'w070', norwegian: 'brun', english: 'brown', article: null, plural: null, category: 'colors', level: 'beginner', imageEmoji: '🟤', phoneticHint: 'broon', ttsText: 'brun' },
+
+  // ANIMALS (w071–w080)
+  { id: 'w071', norwegian: 'hest', english: 'horse', article: 'en', plural: 'hester', category: 'animals', level: 'beginner', imageEmoji: '🐴', phoneticHint: 'hest', ttsText: 'en hest' },
+  { id: 'w072', norwegian: 'ku', english: 'cow', article: 'ei', plural: 'kuer', category: 'animals', level: 'beginner', imageEmoji: '🐄', phoneticHint: 'koo', ttsText: 'ei ku' },
+  { id: 'w073', norwegian: 'gris', english: 'pig', article: 'en', plural: 'griser', category: 'animals', level: 'beginner', imageEmoji: '🐷', phoneticHint: 'grees', ttsText: 'en gris' },
+  { id: 'w074', norwegian: 'sau', english: 'sheep', article: 'en', plural: 'sauer', category: 'animals', level: 'beginner', imageEmoji: '🐑', phoneticHint: 'sow', ttsText: 'en sau' },
+  { id: 'w075', norwegian: 'fugl', english: 'bird', article: 'en', plural: 'fugler', category: 'animals', level: 'beginner', imageEmoji: '🐦', phoneticHint: 'foog-el', ttsText: 'en fugl' },
+  { id: 'w076', norwegian: 'fisk', english: 'fish', article: 'en', plural: 'fisk', category: 'animals', level: 'beginner', imageEmoji: '🐟', phoneticHint: 'fisk', ttsText: 'en fisk' },
+  { id: 'w077', norwegian: 'løve', english: 'lion', article: 'en', plural: 'løver', category: 'animals', level: 'beginner', imageEmoji: '🦁', phoneticHint: 'luh-veh', ttsText: 'en løve' },
+  { id: 'w078', norwegian: 'elefant', english: 'elephant', article: 'en', plural: 'elefanter', category: 'animals', level: 'beginner', imageEmoji: '🐘', phoneticHint: 'el-eh-fahnt', ttsText: 'en elefant' },
+  { id: 'w079', norwegian: 'bjørn', english: 'bear', article: 'en', plural: 'bjørner', category: 'animals', level: 'beginner', imageEmoji: '🐻', phoneticHint: 'byurn', ttsText: 'en bjørn' },
+  { id: 'w080', norwegian: 'rev', english: 'fox', article: 'en', plural: 'rever', category: 'animals', level: 'beginner', imageEmoji: '🦊', phoneticHint: 'rev', ttsText: 'en rev' },
+
+  // FOOD (w081–w090)
+  { id: 'w081', norwegian: 'eple', english: 'apple', article: 'et', plural: 'epler', category: 'food', level: 'beginner', imageEmoji: '🍎', phoneticHint: 'ep-leh', ttsText: 'et eple' },
+  { id: 'w082', norwegian: 'banan', english: 'banana', article: 'en', plural: 'bananer', category: 'food', level: 'beginner', imageEmoji: '🍌', phoneticHint: 'bah-nahn', ttsText: 'en banan' },
+  { id: 'w083', norwegian: 'melk', english: 'milk', article: 'ei', plural: null, category: 'food', level: 'beginner', imageEmoji: '🥛', phoneticHint: 'melk', ttsText: 'melk' },
+  { id: 'w084', norwegian: 'brød', english: 'bread', article: 'et', plural: 'brød', category: 'food', level: 'beginner', imageEmoji: '🍞', phoneticHint: 'brood', ttsText: 'et brød' },
+  { id: 'w085', norwegian: 'ost', english: 'cheese', article: 'en', plural: 'oster', category: 'food', level: 'beginner', imageEmoji: '🧀', phoneticHint: 'oost', ttsText: 'en ost' },
+  { id: 'w086', norwegian: 'egg', english: 'egg', article: 'et', plural: 'egg', category: 'food', level: 'beginner', imageEmoji: '🥚', phoneticHint: 'eg', ttsText: 'et egg' },
+  { id: 'w087', norwegian: 'vann', english: 'water', article: 'et', plural: null, category: 'food', level: 'beginner', imageEmoji: '💧', phoneticHint: 'vahn', ttsText: 'vann' },
+  { id: 'w088', norwegian: 'juice', english: 'juice', article: 'en', plural: null, category: 'food', level: 'beginner', imageEmoji: '🧃', phoneticHint: 'joos', ttsText: 'juice' },
+  { id: 'w089', norwegian: 'is', english: 'ice cream', article: 'en', plural: null, category: 'food', level: 'beginner', imageEmoji: '🍦', phoneticHint: 'ees', ttsText: 'en is' },
+  { id: 'w090', norwegian: 'kake', english: 'cake', article: 'ei', plural: 'kaker', category: 'food', level: 'beginner', imageEmoji: '🎂', phoneticHint: 'kah-keh', ttsText: 'ei kake' },
+
+  // BODY PARTS (w091–w100)
+  { id: 'w091', norwegian: 'hode', english: 'head', article: 'et', plural: 'hoder', category: 'body', level: 'beginner', imageEmoji: '🙂', phoneticHint: 'hoo-deh', ttsText: 'et hode' },
+  { id: 'w092', norwegian: 'øye', english: 'eye', article: 'et', plural: 'øyne', category: 'body', level: 'beginner', imageEmoji: '👁️', phoneticHint: 'oy-eh', ttsText: 'et øye' },
+  { id: 'w093', norwegian: 'nese', english: 'nose', article: 'ei', plural: 'neser', category: 'body', level: 'beginner', imageEmoji: '👃', phoneticHint: 'neh-seh', ttsText: 'ei nese' },
+  { id: 'w094', norwegian: 'munn', english: 'mouth', article: 'en', plural: 'munner', category: 'body', level: 'beginner', imageEmoji: '👄', phoneticHint: 'moon', ttsText: 'en munn' },
+  { id: 'w095', norwegian: 'øre', english: 'ear', article: 'et', plural: 'ører', category: 'body', level: 'beginner', imageEmoji: '👂', phoneticHint: 'uh-reh', ttsText: 'et øre' },
+  { id: 'w096', norwegian: 'hånd', english: 'hand', article: 'ei', plural: 'hender', category: 'body', level: 'beginner', imageEmoji: '✋', phoneticHint: 'hawn', ttsText: 'ei hånd' },
+  { id: 'w097', norwegian: 'fot', english: 'foot', article: 'en', plural: 'føtter', category: 'body', level: 'beginner', imageEmoji: '🦶', phoneticHint: 'foot', ttsText: 'en fot' },
+  { id: 'w098', norwegian: 'arm', english: 'arm', article: 'en', plural: 'armer', category: 'body', level: 'beginner', imageEmoji: '💪', phoneticHint: 'ahrm', ttsText: 'en arm' },
+  { id: 'w099', norwegian: 'mage', english: 'tummy', article: 'en', plural: 'mager', category: 'body', level: 'beginner', imageEmoji: '🤰', phoneticHint: 'mah-geh', ttsText: 'en mage' },
+  { id: 'w100', norwegian: 'rygg', english: 'back', article: 'en', plural: 'rygger', category: 'body', level: 'beginner', imageEmoji: '🦴', phoneticHint: 'rig', ttsText: 'en rygg' },
+];
+
+export const wordMap = Object.fromEntries(words.map(w => [w.id, w]));
